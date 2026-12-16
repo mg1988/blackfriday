@@ -6,9 +6,9 @@
   "category": "media",
   "platforms": ["ios"],
   "pricing": "lifetime",
-  "price": "$2.99",
+  "price": {"regular": 39.99, "sale": 2.99, "currency": "USD"},
   "deal": "93% off Lifetime ($39.99 to $2.99) with code TRITAKEPROLIFETIME in the app",
   "discount": 93,
   "code": "TRITAKEPROLIFETIME",
-  "ends": "2026-12-31"
+  "endDate": "2026-12-31"
 }
